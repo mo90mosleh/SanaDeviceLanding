@@ -5,7 +5,7 @@
   <title>طرح تعویض سل کانتر آزمایشگاهی | سانا</title>
   <meta
     name="description"
-    content="سانا سل کانتر فعلی آزمایشگاه شما را پس از کارشناسی بالاتر از عرف بازار می‌خرد. برای دریافت دستگاه جدید و اطلاع از شرایط ویژه پرداخت درخواست ثبت کنید."
+    content="سانا سل کانتر فعلی آزمایشگاه شما را پس از کارشناسی با بهترین قیمت می‌خرد. برای دریافت دستگاه جدید و اطلاع از شرایط ویژه پرداخت درخواست ثبت کنید."
   />
   <style>
     @font-face {
@@ -299,11 +299,342 @@
         font-size: clamp(27px, 7.9vw, 38px);
       }
     }
+
+    nav {
+      display: flex;
+      gap: 32px;
+    }
+    nav a:hover,
+    summary:hover {
+      color: var(--red);
+    }
+    header .phone {
+      background: #fff3f4;
+      border-radius: 12px;
+      padding: 7px 14px;
+    }
+    .hero {
+      padding: 42px 0 32px;
+    }
+    .hero p {
+      max-width: 480px;
+      line-height: 2.2;
+    }
+    .hero .tag:before {
+      display: none;
+    }
+    .hero .tag {
+      background: #fff1f2;
+      border-radius: 30px;
+      padding: 5px 15px;
+      width: fit-content;
+      font-size: 14px;
+    }
+    .cta {
+      box-shadow: 0 6px 16px #bf011522;
+      gap: 24px;
+    }
+    .cta span {
+      font-size: 23px;
+      line-height: 1;
+    }
+    figure {
+      background:
+        radial-gradient(ellipse at 50% 95%, #f2dbdd, transparent 58%),
+        linear-gradient(140deg, #fff8f8, #f9ebec);
+      isolation: isolate;
+      padding: 38px 0 24px;
+    }
+    figure:before {
+      inset: 7% 15% 11%;
+      border: 1px solid #fff;
+      box-shadow:
+        0 0 0 28px #ffffff42,
+        0 0 0 54px #ffffff32;
+    }
+    figure:after {
+      content: "";
+      position: absolute;
+      bottom: 10%;
+      left: 10%;
+      width: 80%;
+      height: 17%;
+      background: radial-gradient(ellipse, #c1a6a8 0%, white 65%);
+      border-radius: 50%;
+      box-shadow:
+        0 12px 0 #f7f3f3,
+        0 22px 24px #7f172124;
+      z-index: -1;
+    }
+    img {
+      transform: translateY(-5%) scale(2.24);
+      mix-blend-mode: normal;
+    }
+    figcaption {
+      position: absolute;
+      left: 5%;
+      top: 6%;
+      color: #982333;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .dot {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(#eaa1aa, #d9112c);
+      transform: rotate(-30deg) scaleX(1.35);
+      opacity: 0.65;
+      top: 24%;
+      right: 12%;
+    }
+    .dot:nth-child(2) {
+      left: 10%;
+      top: 65%;
+      right: auto;
+      width: 27px;
+      height: 27px;
+      filter: blur(2px);
+    }
+    .dot:nth-child(3) {
+      top: 63%;
+      right: 9%;
+      width: 9px;
+      height: 9px;
+    }
+    .device {
+      background: linear-gradient(120deg, #102931, #1a3e48);
+      color: white;
+      border-radius: 22px;
+      padding: 32px 38px;
+      display: grid;
+      grid-template-columns: 1.2fr 2fr;
+      align-items: center;
+      gap: 18px;
+    }
+    .device h2 {
+      font-size: 26px;
+      margin: 0;
+      line-height: 1.6;
+    }
+    .device p {
+      color: #d1e2e4;
+      font-size: 14px;
+      margin: 3px 0;
+    }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      text-align: center;
+    }
+    .specs div {
+      border-right: 1px solid #ffffff30;
+      color: #d1e2e4;
+      font-size: 13px;
+    }
+    .specs b {
+      display: block;
+      color: white;
+      font-size: 29px;
+      line-height: 1.4;
+    }
+    .device a {
+      justify-content: flex-start;
+      font-size: 13px;
+      color: white;
+      margin-top: 8px;
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+    #steps {
+      margin-top: 58px;
+    }
+    h2 {
+      line-height: 1.6;
+    }
+    ol {
+      border: 0;
+      gap: 18px;
+      padding: 18px 0 0;
+    }
+    li,
+    li + li {
+      background: linear-gradient(140deg, #fff9f9, white 56%);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      display: block;
+      position: relative;
+    }
+    li strong {
+      display: block;
+      font-size: 18px;
+      margin: 18px 0 6px;
+    }
+    li span {
+      position: absolute;
+      left: 22px;
+      top: 18px;
+      background: transparent;
+      color: #a26970;
+      font-size: 15px;
+    }
+    li svg {
+      display: block;
+      padding: 11px;
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: #ffecef;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .request {
+      background: radial-gradient(ellipse at 100% 100%, #f9dfe2, transparent 66%), #fff6f6;
+      border: 1px solid #fae3e5;
+    }
+    .request form {
+      box-shadow: 0 12px 34px #5b15200a;
+    }
+    .request .phone {
+      width: max-content;
+      gap: 10px;
+      font-size: 19px;
+    }
+    #faq {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 30px;
+      margin: 55px 0;
+    }
+    details {
+      border-bottom: 1px solid var(--line);
+      padding: 17px 0;
+    }
+    summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: bold;
+    }
+    summary:after {
+      content: "+";
+      color: var(--red);
+      font-size: 22px;
+      line-height: 1.4;
+    }
+    details[open] summary:after {
+      content: "−";
+    }
+    details p {
+      font-size: 15px;
+      margin: 10px 0 0;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+    }
+    @media (max-width: 940px) {
+      nav {
+        display: none;
+      }
+      .device {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .device a {
+        justify-content: center;
+      }
+      .specs div:first-child {
+        border: 0;
+      }
+    }
+    @media (max-width: 800px) {
+      .hero {
+        padding: 22px 0;
+        gap: 20px;
+      }
+      .hero p {
+        font-size: 15px;
+        line-height: 2;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin: 12px 0;
+      }
+      .hero .tag {
+        font-size: 12px;
+      }
+      figure {
+        padding: 30px 0 14px;
+      }
+      figcaption {
+        font-size: 10px;
+      }
+      .device {
+        padding: 22px 12px;
+        gap: 14px;
+      }
+      .device h2 {
+        font-size: 23px;
+      }
+      .specs {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 0;
+      }
+      .specs div:nth-child(3) {
+        border: 0;
+      }
+      .specs b {
+        font-size: 24px;
+      }
+      #steps,
+      #faq {
+        margin-top: 36px;
+      }
+      ol {
+        gap: 10px;
+      }
+      li,
+      li + li {
+        padding: 16px;
+      }
+      li strong {
+        margin-top: 10px;
+      }
+      .request {
+        gap: 18px;
+      }
+      .request > div {
+        padding: 6px;
+      }
+      .request p {
+        margin-bottom: 10px;
+      }
+      #faq {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-bottom: 34px;
+      }
+      summary {
+        font-size: 15px;
+      }
+    }
   </style>
   <header>
     <a class="brand" href="../../" aria-label="صفحه اصلی سانا"
       ><i class="logo"></i><span>سانا شفابخش راسپینا</span></a
     >
+    <nav>
+      <a href="#device">دستگاه جدید</a><a href="#steps">مراحل تعویض</a
+      ><a href="#faq">سؤالات متداول</a>
+    </nav>
     <a class="phone" href="tel:+982633107"
       ><svg
         width="19"
@@ -321,10 +652,11 @@
     <section class="hero">
       <div>
         <div class="tag">طرح تعویض سل کانتر سانا</div>
-        <h1>سل کانتر قدیمی‌تان را<br /><em>بالاتر از عرف بازار</em> می‌خریم</h1>
+        <h1>سل کانتر قدیمی‌تان را<br /><em>با بهترین قیمت</em> می‌خریم</h1>
         <p>
           کارشناسان سانا دستگاه فعلی آزمایشگاه شما را بررسی و قیمت‌گذاری می‌کنند. با تأیید شما، ارزش
-          آن از قیمت سل کانتر جدید گتین مدل <bdi>BHA3000</bdi> کسر می‌شود و برای پرداخت مابه‌التفاوت، شرایط ویژه دارید.
+          آن از قیمت سل کانتر جدید گتین مدل <bdi>BHA3000</bdi> کسر می‌شود و برای پرداخت
+          مابه‌التفاوت، شرایط ویژه دارید.
         </p>
         <div class="row">
           <a class="cta" href="#request">درخواست کارشناسی <span>←</span></a
@@ -332,6 +664,7 @@
         </div>
       </div>
       <figure>
+        <i class="dot"></i><i class="dot"></i><i class="dot"></i>
         <img
           src="../../product-assets/getein/images/bha3000.webp"
           alt="سل کانتر جدید گتین مدل BHA3000"
@@ -339,16 +672,42 @@
         <figcaption dir="ltr">GETEIN · BHA3000</figcaption>
       </figure>
     </section>
-    <ol id="steps" aria-label="مراحل تعویض">
-      <li>
+    <section id="device" class="device">
+      <div>
+        <h2><bdi>Getein BHA3000</bdi></h2>
+        <p>سل کانتر سه‌پارت برای آزمایش‌های روزانه CBC</p>
+        <a href="../bha3000/">مشاهده مشخصات کامل دستگاه ←</a>
+      </div>
+      <div class="specs">
+        <div><b>۲۱</b>پارامتر</div>
+        <div><b>۶</b>میکرولیتر خون وریدی</div>
+        <div><b>۱۰٫۴</b>اینچ نمایشگر لمسی</div>
+        <div><b>۱۰٬۰۰۰</b>نتیجه قابل ذخیره</div>
+      </div>
+    </section>
+    <div class="tag" id="steps">مراحل تعویض</div>
+    <h2>از ثبت درخواست تا تحویل دستگاه جدید</h2>
+    <ol aria-label="مراحل تعویض">
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M9 5H5v17h14V5h-4 M9 3h6v4H9z M9 12h6 M9 16h4" />
+        </svg>
         <span>۰۱</span><strong>ثبت درخواست</strong>
-        <p>مشخصات تماس و نام آزمایشگاه را وارد کنید.</p>
+        <p>نام، شماره موبایل و نام آزمایشگاه را ثبت کنید تا کارشناس سانا با شما تماس بگیرد.</p>
       </li>
-      <li>
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6 M7 10l2 2 4-4" />
+        </svg>
         <span>۰۲</span><strong>کارشناسی دستگاه فعلی</strong>
         <p>سانا پس از بررسی مدل و وضعیت دستگاه، قیمت خرید را اعلام می‌کند.</p>
       </li>
-      <li>
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path
+            d="M3 5h12v13H7 M3 5v13h1 M15 9h4l3 5v4h-2 M15 18h1 M8 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M20 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0"
+          />
+        </svg>
         <span>۰۳</span><strong>دریافت سل کانتر <bdi>BHA3000</bdi></strong>
         <p>پس از توافق بر سر قیمت و شرایط پرداخت، زمان تحویل را هماهنگ می‌کنیم.</p>
       </li>
@@ -357,7 +716,11 @@
       <div>
         <div class="tag">درخواست کارشناسی</div>
         <h2>سل کانتر شما چقدر می‌ارزد؟</h2>
-        <p>کارشناس سانا برای دریافت مشخصات دستگاه و توضیح شرایط ویژه تعویض با شما تماس می‌گیرد.</p>
+        <p>
+          فرم را پر کنید تا کارشناس سانا برای بررسی دستگاه با شما تماس بگیرد. اگر مدل دستگاه و سال
+          خرید آن را می‌دانید، هنگام تماس به کارشناس بگویید.
+        </p>
+        <a class="phone" href="tel:+982633107">۰۲۶ ۳۳۱۰۷ <small>تماس با سانا</small></a>
       </div>
       <form>
         <label
@@ -393,6 +756,39 @@
         <button>ثبت درخواست کارشناسی</button>
         <output role="status"></output>
       </form>
+    </section>
+    <section id="faq">
+      <div>
+        <div class="tag">پیش از ثبت درخواست</div>
+        <h2>سؤالات متداول</h2>
+      </div>
+      <div>
+        <details open>
+          <summary>قیمت خرید دستگاه فعلی را چه کسی تعیین می‌کند؟</summary>
+          <p>
+            کارشناسان سانا مدل و وضعیت دستگاه شما را بررسی می‌کنند و قیمت خرید را اعلام می‌کنند.
+            تعویض پس از تأیید شما انجام می‌شود.
+          </p>
+        </details>
+        <details>
+          <summary>مبلغی که باید بپردازم چطور محاسبه می‌شود؟</summary>
+          <p>
+            قیمت توافق‌شده برای خرید دستگاه فعلی از قیمت گتین مدل BHA3000 کم می‌شود. کارشناس سانا
+            مبلغ باقی‌مانده و شرایط ویژه پرداخت را پیش از تصمیم‌گیری به شما اعلام می‌کند.
+          </p>
+        </details>
+        <details>
+          <summary>می‌توانم مدل دیگری را برای دستگاه جدید انتخاب کنم؟</summary>
+          <p>در این طرح فقط سل کانتر سه‌پارت گتین مدل BHA3000 ارائه می‌شود.</p>
+        </details>
+        <details>
+          <summary>برای ثبت درخواست به عکس یا مدارک دستگاه نیاز دارم؟</summary>
+          <p>
+            برای تکمیل فرم، نام و نام خانوادگی، نام آزمایشگاه و شماره موبایل کافی است. اگر برای
+            کارشناسی به اطلاعات بیشتری نیاز باشد، کارشناس هنگام تماس راهنمایی‌تان می‌کند.
+          </p>
+        </details>
+      </div>
     </section>
   </main>
   <footer>سانا شفابخش راسپینا<a class="phone" href="tel:+982633107">۰۲۶ ۳۳۱۰۷</a></footer>
