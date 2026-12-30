@@ -627,8 +627,8 @@
       }
     }
   </style>
-  <header>
-    <a class="brand" href="../../" aria-label="صفحه اصلی سانا"
+  <header id="top">
+    <a class="brand" href="#top" aria-label="بازگشت به بالای صفحه"
       ><i class="logo"></i><span>سانا شفابخش راسپینا</span></a
     >
     <nav>
@@ -676,7 +676,11 @@
       <div>
         <h2><bdi>Getein BHA3000</bdi></h2>
         <p>سل کانتر سه‌پارت برای آزمایش‌های روزانه CBC</p>
-        <a href="../bha3000/">مشاهده مشخصات کامل دستگاه ←</a>
+        <a
+          href="../../product-assets/getein/catalogs/GETEIN-BHA3000-Catalog.pdf"
+          download="GETEIN-BHA3000-Catalog.pdf"
+          >دانلود کاتالوگ <bdi>BHA3000</bdi> ↓</a
+        >
       </div>
       <div class="specs">
         <div><b>۲۱</b>پارامتر</div>
@@ -763,7 +767,7 @@
         <h2>سؤالات متداول</h2>
       </div>
       <div>
-        <details open>
+        <details>
           <summary>قیمت خرید دستگاه فعلی را چه کسی تعیین می‌کند؟</summary>
           <p>
             کارشناسان سانا مدل و وضعیت دستگاه شما را بررسی می‌کنند و قیمت خرید را اعلام می‌کنند.
@@ -822,7 +826,7 @@
         productModel: product,
         manufacturer: company,
         productCategory: "CBC",
-        landingPage: "/cbc/trade-in",
+        landingPage: location.pathname.replace(/\/$/, "") || "/",
         utm,
         honeypot: website,
         fullName: name,
