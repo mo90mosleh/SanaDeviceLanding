@@ -114,6 +114,39 @@ try {
         if (base === "/")
           assert.ok(!target.startsWith("/SanaDeviceLanding/"), `Stale project prefix: ${target}`);
       }
+      if (route === "/") {
+        assert.equal(await page.locator("details[open]").count(), 0);
+        const models = ["BHA3000", "BHA5000", "BHA5100"];
+        for (const model of models) {
+          await page.locator('[data-model="' + model + '"]').click();
+          assert.equal(await page.locator("select").inputValue(), model);
+          const pdf = await page.locator('a[download*="' + model + '"]').getAttribute("href");
+          assert.equal((await fetch(new URL(pdf, url))).status, 200);
+        }
+        let lead;
+        await page.route("**/*", async (intercept) => {
+          const request = intercept.request();
+          if (request.method() !== "POST") return intercept.continue();
+          lead = request.postDataJSON();
+          await intercept.fulfill({
+            status: 200,
+            headers: { "Access-Control-Allow-Origin": "*" },
+            body: "OK",
+          });
+        });
+        await page.fill('[name="fullName"]', "کاربر آزمایشی");
+        await page.fill('[name="labName"]', "آزمایشگاه آزمایشی");
+        await page.fill('[name="mobile"]', "09123456789");
+        await page.click("form button");
+        await page.getByText(/درخواست شما ثبت شد/u).waitFor();
+        assert.equal(lead.product, "BHA5100");
+        assert.equal(lead.campaign, "sana_cbc_trade_in");
+        assert.equal(lead.landingPage, "/");
+        assert.deepEqual(errors, []);
+        results.push({ route, width, status: "passed" });
+        await page.close();
+        continue;
+      }
       await reviewFamilyTheme(page, route);
       if (["/cbc/bha3000", "/cbc/bha5000", "/poct/fs-205"].includes(route) && width === 390) {
         await captureReviewPreview(page, `brand-hero-${route.split("/").at(-1)}-${width}`, {
