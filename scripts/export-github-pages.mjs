@@ -8,17 +8,12 @@ const base = pagesBase;
 assert.ok(base.startsWith("/") && base.endsWith("/"));
 const output = path.resolve("artifacts/github-pages");
 const origin = "http://127.0.0.1:4175";
-const routes = [
-  "/",
-  "/cbc/bha3000",
-  "/cbc/bha5000",
-  "/cbc/bha5100",
-  "/poct/fs-114",
-  "/poct/fs-205",
-];
+const routes = ["/cbc/bha3000", "/cbc/bha5000", "/cbc/bha5100", "/poct/fs-114", "/poct/fs-205"];
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(".output/public", output, { recursive: true });
+// Serve the trade-in campaign at the existing Pages root, retaining bookmarked product URLs.
+await cp("campaign/index.html", path.join(output, "index.html"));
 const server = spawn(process.execPath, [".output/server/index.mjs"], {
   env: { ...process.env, HOST: "127.0.0.1", PORT: "4175" },
   stdio: ["ignore", "ignore", "inherit"],

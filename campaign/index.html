@@ -1,0 +1,1355 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>طرح تعویض سل کانتر آزمایشگاهی | سانا</title>
+  <meta
+    name="description"
+    content="سانا سل کانتر فعلی آزمایشگاه شما را پس از کارشناسی با بهترین قیمت می‌خرد. برای دریافت دستگاه جدید و اطلاع از شرایط ویژه پرداخت درخواست ثبت کنید."
+  />
+  <style>
+    @font-face {
+      font-family: Vazirmatn;
+      src: url(./fonts/Vazirmatn-Regular.woff2);
+      font-display: swap;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #142c35;
+      font:
+        16px/1.95 Vazirmatn,
+        Tahoma,
+        sans-serif;
+      --red: #bf0115;
+      --line: #dfe7eb;
+    }
+    header,
+    main,
+    footer {
+      width: min(1140px, 91%);
+      margin: auto;
+    }
+    header,
+    footer,
+    .row,
+    a,
+    button,
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    header {
+      height: 82px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .logo {
+      width: 116px;
+      height: 26px;
+      background: var(--red);
+      mask: url(./product-assets/branding/sana-logo.png) center 48%/100% auto no-repeat;
+    }
+    .phone {
+      color: var(--red);
+      font-weight: bold;
+      direction: ltr;
+    }
+    .hero,
+    .request {
+      display: grid;
+      grid-template-columns: 1.04fr 1fr;
+      gap: 5%;
+      align-items: center;
+    }
+    .hero {
+      padding: 52px 0;
+    }
+    .tag {
+      color: var(--red);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+    .tag:before {
+      content: "";
+      width: 30px;
+      height: 3px;
+      background: currentColor;
+    }
+    h1 {
+      font-size: clamp(34px, 3.8vw, 52px);
+      line-height: 1.55;
+      margin: 16px 0;
+    }
+    em {
+      font-style: normal;
+      color: var(--red);
+    }
+    p {
+      color: #51666e;
+      margin: 0 0 22px;
+    }
+    .cta,
+    button {
+      justify-content: center;
+      background: var(--red);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font: inherit;
+      font-weight: bold;
+      padding: 11px 22px;
+      cursor: pointer;
+    }
+    .cta:hover,
+    button:hover {
+      background: #990111;
+    }
+    .row {
+      justify-content: flex-start;
+      gap: 26px;
+      font-size: 15px;
+    }
+    ol {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 26px 0;
+      border-block: 1px solid var(--line);
+      margin: 0;
+      list-style: none;
+    }
+    li {
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0 14px;
+    }
+    li + li {
+      border-right: 1px solid var(--line);
+    }
+    li span {
+      grid-row: span 2;
+      color: var(--red);
+      background: #fff1f3;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      line-height: 42px;
+      text-align: center;
+    }
+    li p,
+    small,
+    footer {
+      font-size: 14px;
+      color: #61747c;
+      margin: 4px 0 0;
+    }
+    .request {
+      margin: 48px 0;
+      padding: 4%;
+      border-radius: 22px;
+      background: #f5f8fa;
+    }
+    h2 {
+      font-size: 30px;
+      margin: 6px 0;
+    }
+    form {
+      display: grid;
+      gap: 12px;
+      background: white;
+      border: 1px solid var(--line);
+      padding: 24px;
+      border-radius: 16px;
+      font-size: 14px;
+    }
+    input {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      font: inherit;
+      font-size: 16px;
+      border: 1px solid #cad6db;
+      border-radius: 9px;
+      padding: 6px 12px;
+    }
+    :focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 3px;
+    }
+    .trap {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      clip-path: inset(100%);
+      overflow: hidden;
+    }
+    button:disabled {
+      opacity: 0.6;
+    }
+    output {
+      color: var(--red);
+    }
+    output:empty {
+      display: none;
+    }
+    footer {
+      margin: 0 auto 24px;
+    }
+    @media (max-width: 800px) {
+      header {
+        height: 64px;
+      }
+      .brand span {
+        display: none;
+      }
+      .logo {
+        width: 92px;
+      }
+      .hero,
+      .request,
+      ol {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+      .hero {
+        padding: 28px 0;
+      }
+      .row {
+        gap: 16px;
+        font-size: 14px;
+      }
+      .cta {
+        padding: 10px 14px;
+      }
+      li + li {
+        border: 0;
+      }
+      li {
+        padding: 0;
+      }
+      .request {
+        margin: 28px 0;
+        padding: 20px 12px;
+        gap: 0;
+      }
+      form {
+        padding: 16px;
+      }
+      h2 {
+        font-size: 24px;
+      }
+      footer {
+        font-size: 12px;
+      }
+      h1 {
+        font-size: clamp(27px, 7.9vw, 38px);
+      }
+    }
+
+    nav {
+      display: flex;
+      gap: 32px;
+    }
+    nav a:hover,
+    summary:hover {
+      color: var(--red);
+    }
+    header .phone {
+      background: #fff3f4;
+      border-radius: 12px;
+      padding: 7px 14px;
+    }
+    .hero {
+      padding: 42px 0 32px;
+    }
+    .hero p {
+      max-width: 480px;
+      line-height: 2.2;
+    }
+    .hero .tag:before {
+      display: none;
+    }
+    .hero .tag {
+      background: #fff1f2;
+      border-radius: 30px;
+      padding: 5px 15px;
+      width: fit-content;
+      font-size: 14px;
+    }
+    .cta {
+      box-shadow: 0 6px 16px #bf011522;
+      gap: 24px;
+    }
+    .cta span {
+      font-size: 23px;
+      line-height: 1;
+    }
+    #steps {
+      margin-top: 58px;
+    }
+    h2 {
+      line-height: 1.6;
+    }
+    ol {
+      border: 0;
+      gap: 18px;
+      padding: 18px 0 0;
+    }
+    li,
+    li + li {
+      background: linear-gradient(140deg, #fff9f9, white 56%);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      display: block;
+      position: relative;
+    }
+    li strong {
+      display: block;
+      font-size: 18px;
+      margin: 18px 0 6px;
+    }
+    li span {
+      position: absolute;
+      left: 22px;
+      top: 18px;
+      background: transparent;
+      color: #a26970;
+      font-size: 15px;
+    }
+    li svg {
+      display: block;
+      padding: 11px;
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: #ffecef;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .request {
+      background: radial-gradient(ellipse at 100% 100%, #f9dfe2, transparent 66%), #fff6f6;
+      border: 1px solid #fae3e5;
+    }
+    .request form {
+      box-shadow: 0 12px 34px #5b15200a;
+    }
+    .request .phone {
+      width: max-content;
+      gap: 10px;
+      font-size: 19px;
+    }
+    #faq {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 30px;
+      margin: 55px 0;
+    }
+    details {
+      border-bottom: 1px solid var(--line);
+      padding: 17px 0;
+    }
+    summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: bold;
+    }
+    summary:after {
+      content: "+";
+      color: var(--red);
+      font-size: 22px;
+      line-height: 1.4;
+    }
+    details[open] summary:after {
+      content: "−";
+    }
+    details p {
+      font-size: 15px;
+      margin: 10px 0 0;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+    }
+    @media (max-width: 940px) {
+      nav {
+        display: none;
+      }
+    }
+    @media (max-width: 800px) {
+      .hero {
+        padding: 22px 0;
+        gap: 20px;
+      }
+      .hero p {
+        font-size: 15px;
+        line-height: 2;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin: 12px 0;
+      }
+      .hero .tag {
+        font-size: 12px;
+      }
+      #steps,
+      #faq {
+        margin-top: 36px;
+      }
+      ol {
+        gap: 10px;
+      }
+      li,
+      li + li {
+        padding: 16px;
+      }
+      li strong {
+        margin-top: 10px;
+      }
+      .request {
+        gap: 18px;
+      }
+      .request > div {
+        padding: 6px;
+      }
+      .request p {
+        margin-bottom: 10px;
+      }
+      #faq {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-bottom: 34px;
+      }
+      summary {
+        font-size: 15px;
+      }
+    }
+
+    #device {
+      padding-top: 24px;
+    }
+    .models {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 22px;
+    }
+    article {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      padding: 14px;
+      box-shadow: 0 6px 24px #142c3507;
+    }
+    .photo {
+      isolation: isolate;
+      height: 175px;
+      background: linear-gradient(150deg, #fafcfd, #eef3f6);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .photo img {
+      height: 145px;
+      width: 100%;
+      object-fit: contain;
+      transform: none;
+    }
+    .photo .m3000 {
+      width: auto;
+      height: 193%;
+      transform: translateY(-6%);
+    }
+    .photo .m5000 {
+      transform: scale(1.13);
+    }
+    .model,
+    .actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 16px 6px 0;
+    }
+    .model h3 {
+      margin: 0;
+      font-size: 23px;
+    }
+    .model span {
+      background: #edf5f5;
+      color: #20535a;
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+    article ul {
+      padding: 0 8px;
+      margin: 12px 0 20px;
+    }
+    article li,
+    article li + li {
+      background: none;
+      border: 0;
+      padding: 2px 0;
+      font-size: 14px;
+      color: #51666e;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    article li:before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--red);
+      border-radius: 50%;
+    }
+    .actions {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      font-size: 14px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .actions a:first-child {
+      padding: 7px 18px;
+      border-radius: 10px;
+      background: #153640;
+      color: white;
+    }
+    .actions a:hover {
+      color: var(--red);
+    }
+    .actions a:first-child:hover {
+      background: var(--red);
+      color: white;
+    }
+    select {
+      display: block;
+      width: 100%;
+      font: inherit;
+      font-size: 16px;
+      padding: 8px;
+      border: 1px solid #cad6db;
+      border-radius: 9px;
+      background: white;
+      color: inherit;
+      margin-top: 4px;
+    }
+    form {
+      min-width: 0;
+    }
+    @media (max-width: 800px) {
+      .models {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .photo {
+        height: 135px;
+      }
+      .photo img {
+        height: 113px;
+      }
+      .model {
+        margin-top: 8px;
+      }
+      article ul {
+        margin: 6px;
+      }
+      .actions {
+        margin-top: 10px;
+      }
+      #device {
+        padding-top: 8px;
+      }
+    }
+    .hero-showcase {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px 8px;
+      background: white;
+      overflow: hidden;
+    }
+    .showcase-tag {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .showcase-tag bdi {
+      color: var(--brand);
+      background: var(--brand-soft);
+      padding: 4px 8px;
+      border-radius: 5px;
+      font:
+        700 12px Arial,
+        sans-serif;
+    }
+    .showcase-slides {
+      display: grid;
+      height: 240px;
+      margin: 10px 0 12px;
+      background: var(--soft);
+      border-radius: 10px;
+    }
+    .showcase-slide {
+      grid-area: 1 / 1;
+      min-width: 0;
+      min-height: 0;
+      padding: 12px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s;
+    }
+    .showcase-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .showcase-slide .product-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+    .showcase-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 60px;
+    }
+    .showcase-bottom > div {
+      min-width: 0;
+      display: grid;
+      gap: 5px;
+    }
+    .showcase-bottom bdi {
+      font:
+        700 18px/1.4 Arial,
+        sans-serif;
+    }
+    .showcase-bottom > div > span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .showcase-details {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      flex-shrink: 0;
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .slideshow-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      margin-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+    .slideshow-controls button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 44px;
+      width: 44px;
+      min-height: 44px;
+      border: 0;
+      background: transparent;
+      border-radius: 7px;
+      color: var(--brand);
+      cursor: pointer;
+    }
+    .slideshow-controls button:hover {
+      background: var(--brand-soft);
+    }
+    .slideshow-dots {
+      display: flex;
+      align-items: center;
+    }
+    .slideshow-dots button {
+      width: 28px;
+      flex-basis: 28px;
+    }
+    .slideshow-dots button span {
+      width: 6px;
+      height: 6px;
+      background: #bbc9c2;
+      border-radius: 8px;
+      transition:
+        width 0.18s,
+        background 0.18s;
+    }
+    .slideshow-dots button.is-active span {
+      width: 18px;
+      background: var(--brand);
+    }
+
+    .hero-showcase {
+      --brand: #02753b;
+      --brand-soft: #edf7f0;
+      --soft: #f5f8fa;
+      --muted: #61747c;
+      --radius-lg: 22px;
+    }
+    .showcase-slides {
+      overflow: hidden;
+      touch-action: pan-y pinch-zoom;
+    }
+    .showcase-slide {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .showcase-slide .product-image {
+      max-height: 100%;
+      display: block;
+    }
+    .slideshow-controls button {
+      padding: 0;
+      font: 24px Arial;
+    }
+    .slideshow-controls .slideshow-toggle {
+      font-size: 15px;
+    }
+    .slideshow-controls svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+    textarea {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      padding: 8px 12px;
+      border: 1px solid #cad6db;
+      border-radius: 9px;
+      resize: vertical;
+      font: inherit;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+    textarea::placeholder {
+      font-size: 13px;
+    }
+    .mobile-open {
+      display: none;
+    }
+    dialog {
+      padding: 0;
+      border: none;
+      color: inherit;
+      width: min(94vw, 440px);
+      max-width: 96vw;
+      max-height: 92dvh;
+      border-radius: 20px;
+      overscroll-behavior: contain;
+    }
+    dialog::backdrop {
+      background: #0d222da6;
+      backdrop-filter: blur(3px);
+    }
+    body:has(dialog[open]) {
+      overflow: hidden;
+    }
+    .modal-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      padding: 12px 18px;
+      background: white;
+      border-bottom: 1px solid var(--line);
+      z-index: 2;
+    }
+    .modal-title h2 {
+      font-size: 19px;
+      margin: 0;
+    }
+    .modal-title button {
+      background: #f5f8fa;
+      color: inherit;
+      font: 25px Arial;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+    }
+    dialog form {
+      padding: 14px 18px 20px;
+      gap: 9px;
+      border: none;
+    }
+    dialog form label {
+      display: block;
+      min-width: 0;
+    }
+    dialog input,
+    dialog select {
+      padding: 6px 9px;
+      line-height: 1.65;
+    }
+    dialog textarea {
+      min-height: 62px;
+    }
+    @media (max-width: 640px) {
+      .hero-showcase {
+        padding: 12px 12px 4px;
+      }
+      .showcase-slides {
+        height: 196px;
+      }
+      .showcase-bottom bdi {
+        font-size: 16px;
+      }
+      .showcase-bottom {
+        gap: 4px;
+      }
+      .mobile-open {
+        display: flex;
+        margin-top: 16px;
+      }
+      .request > form {
+        display: none;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .showcase-slide,
+      .slideshow-dots button span {
+        transition: none;
+      }
+    }
+  </style>
+  <header id="top" class="site-header">
+    <a class="brand" href="#top" aria-label="بازگشت به بالای صفحه"
+      ><i class="logo"></i><span>سانا شفابخش راسپینا</span></a
+    >
+    <nav>
+      <a href="#device">مدل‌های طرح</a><a href="#steps">مراحل تعویض</a
+      ><a href="#faq">سؤالات متداول</a>
+    </nav>
+    <a class="phone" href="tel:+982633107"
+      ><svg
+        width="19"
+        height="19"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+      >
+        <path d="M3 3h5l2 5-3 3q2 4 6 6l3-3 5 2v5Q5 23 3 3Z" /></svg
+      >۰۲۶ ۳۳۱۰۷</a
+    >
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="tag">طرح تعویض سل کانتر سانا</div>
+        <h1>سل کانتر قدیمی‌تان را<br /><em>با بهترین قیمت</em> می‌خریم</h1>
+        <p>
+          کارشناسان سانا دستگاه فعلی آزمایشگاه شما را بررسی و قیمت‌گذاری می‌کنند. با تأیید شما، ارزش
+          آن از قیمت یکی از سه مدل سل کانتر Getein به انتخاب شما کسر می‌شود و برای پرداخت
+          مابه‌التفاوت، شرایط ویژه دارید.
+        </p>
+        <div class="row">
+          <a class="cta" href="#request">درخواست کارشناسی <span>←</span></a
+          ><a href="#device">مقایسه مدل‌ها ↓</a>
+        </div>
+      </div>
+      <section
+        class="hero-showcase"
+        aria-label="دستگاه‌های طرح تعویض سانا"
+        aria-roledescription="اسلایدر"
+      >
+        <div class="showcase-tag"><span>دستگاه‌های سانا</span><bdi>CBC</bdi></div>
+        <div class="showcase-slides">
+          <div class="showcase-slide is-active" data-name="BHA3000">
+            <svg
+              role="img"
+              aria-label="Getein BHA3000"
+              class="product-image"
+              viewBox="220 240 360 365"
+              overflow="hidden"
+            >
+              <image href="./product-assets/getein/images/bha3000.webp" width="800" height="800" />
+            </svg>
+          </div>
+          <div class="showcase-slide" data-name="BHA5000">
+            <svg
+              role="img"
+              aria-label="Getein BHA5000"
+              class="product-image"
+              viewBox="330 0 1020 977"
+              overflow="hidden"
+            >
+              <image href="./product-assets/getein/images/bha5000.webp" width="1609" height="977" />
+            </svg>
+          </div>
+          <div class="showcase-slide" data-name="BHA5100">
+            <img
+              class="product-image"
+              src="./product-assets/getein/images/bha5100.webp"
+              alt="Getein BHA5100"
+            />
+          </div>
+        </div>
+        <div class="showcase-bottom">
+          <div><bdi>Getein BHA3000</bdi><span>آنالایزر هماتولوژی</span></div>
+          <a class="showcase-details" href="#request">انتخاب این مدل ←</a>
+        </div>
+        <div class="slideshow-controls">
+          <button type="button" aria-label="دستگاه قبلی">
+            <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></svg>
+          </button>
+          <div class="slideshow-dots">
+            <button type="button" aria-label="نمایش Getein BHA3000"><span></span></button
+            ><button type="button" aria-label="نمایش Getein BHA5000"><span></span></button
+            ><button type="button" aria-label="نمایش Getein BHA5100"><span></span></button>
+          </div>
+          <button type="button" aria-label="دستگاه بعدی">
+            <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></svg>
+          </button>
+          <button type="button" class="slideshow-toggle" aria-label="توقف نمایش خودکار">Ⅱ</button>
+        </div>
+      </section>
+    </section>
+    <section id="device">
+      <div class="tag">مدل‌های طرح تعویض</div>
+      <h2>کدام سل کانتر برای آزمایشگاه شما مناسب است؟</h2>
+      <div class="models">
+        <article>
+          <div class="photo">
+            <img
+              class="m3000"
+              src="./product-assets/getein/images/bha3000.webp"
+              alt="سل کانتر Getein BHA3000"
+            />
+          </div>
+          <div class="model">
+            <h3 dir="ltr">BHA3000</h3>
+            <span>سه‌پارت</span>
+          </div>
+          <ul>
+            <li>۲۱ پارامتر</li>
+            <li>۶ میکرولیتر خون وریدی</li>
+            <li>نمایشگر لمسی ۱۰٫۴ اینچی</li>
+          </ul>
+          <div class="actions">
+            <a href="#request" data-model="BHA3000">انتخاب مدل</a
+            ><a
+              href="./product-assets/getein/catalogs/GETEIN-BHA3000-Catalog.pdf"
+              download="GETEIN-BHA3000-Catalog.pdf"
+              aria-label="دانلود کاتالوگ BHA3000"
+              >دانلود کاتالوگ ↓</a
+            >
+          </div>
+        </article>
+        <article>
+          <div class="photo">
+            <img
+              class="m5000"
+              src="./product-assets/getein/images/bha5000.webp"
+              alt="سل کانتر Getein BHA5000"
+            />
+          </div>
+          <div class="model">
+            <h3 dir="ltr">BHA5000</h3>
+            <span>پنج‌پارت</span>
+          </div>
+          <ul>
+            <li>۲۵ پارامتر</li>
+            <li>تا ۶۰ نمونه در ساعت</li>
+            <li>۱۵ میکرولیتر خون وریدی</li>
+          </ul>
+          <div class="actions">
+            <a href="#request" data-model="BHA5000">انتخاب مدل</a
+            ><a
+              href="./product-assets/getein/catalogs/GETEIN-BHA5000-Catalog.pdf"
+              download="GETEIN-BHA5000-Catalog.pdf"
+              aria-label="دانلود کاتالوگ BHA5000"
+              >دانلود کاتالوگ ↓</a
+            >
+          </div>
+        </article>
+        <article>
+          <div class="photo">
+            <img
+              class="m5100"
+              src="./product-assets/getein/images/bha5100.webp"
+              alt="سل کانتر Getein BHA5100"
+            />
+          </div>
+          <div class="model">
+            <h3 dir="ltr">BHA5100</h3>
+            <span>پنج‌پارت</span>
+          </div>
+          <ul>
+            <li>۲۵ پارامتر</li>
+            <li>نمونه‌برداری و مخلوط‌سازی خودکار</li>
+            <li>جایگاه نمونه اورژانسی</li>
+          </ul>
+          <div class="actions">
+            <a href="#request" data-model="BHA5100">انتخاب مدل</a
+            ><a
+              href="./product-assets/getein/catalogs/GETEIN-BHA5100-Catalog.pdf"
+              download="GETEIN-BHA5100-Catalog.pdf"
+              aria-label="دانلود کاتالوگ BHA5100"
+              >دانلود کاتالوگ ↓</a
+            >
+          </div>
+        </article>
+      </div>
+    </section>
+    <div class="tag" id="steps">مراحل تعویض</div>
+    <h2>از ثبت درخواست تا تحویل دستگاه جدید</h2>
+    <ol aria-label="مراحل تعویض">
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M9 5H5v17h14V5h-4 M9 3h6v4H9z M9 12h6 M9 16h4" />
+        </svg>
+        <span>۰۱</span><strong>ثبت درخواست</strong>
+        <p>نام، شماره موبایل و نام آزمایشگاه را ثبت کنید تا کارشناس سانا با شما تماس بگیرد.</p>
+      </li>
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6 M7 10l2 2 4-4" />
+        </svg>
+        <span>۰۲</span><strong>کارشناسی دستگاه فعلی</strong>
+        <p>سانا پس از بررسی مدل و وضعیت دستگاه، قیمت خرید را اعلام می‌کند.</p>
+      </li>
+      <li class="step">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path
+            d="M3 5h12v13H7 M3 5v13h1 M15 9h4l3 5v4h-2 M15 18h1 M8 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M20 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0"
+          />
+        </svg>
+        <span>۰۳</span><strong>تحویل مدل انتخابی شما</strong>
+        <p>پس از توافق بر سر قیمت و شرایط پرداخت، زمان تحویل را هماهنگ می‌کنیم.</p>
+      </li>
+    </ol>
+    <section class="request" id="request">
+      <div>
+        <div class="tag">درخواست کارشناسی</div>
+        <h2>سل کانتر شما چقدر می‌ارزد؟</h2>
+        <p>
+          فرم را پر کنید تا کارشناس سانا برای بررسی دستگاه با شما تماس بگیرد. اگر مدل دستگاه و سال
+          خرید آن را می‌دانید، در بخش توضیحات بنویسید.
+        </p>
+        <a class="phone" href="tel:+982633107">۰۲۶ ۳۳۱۰۷ <small>تماس با سانا</small></a>
+        <a class="cta mobile-open" href="#request">درخواست کارشناسی ←</a>
+      </div>
+      <form>
+        <label
+          >مدل دستگاه جدید<select name="model">
+            <option value="CBC">برای انتخاب مدل مشاوره می‌خواهم</option>
+            <option value="BHA3000">Getein BHA3000 • سه‌پارت</option>
+            <option value="BHA5000">Getein BHA5000 • پنج‌پارت</option>
+            <option value="BHA5100">Getein BHA5100 • پنج‌پارت</option>
+          </select></label
+        >
+        <label
+          >نام و نام خانوادگی<input
+            name="fullName"
+            autocomplete="name"
+            required
+            minlength="3"
+            maxlength="100"
+        /></label>
+        <label
+          >نام آزمایشگاه<input
+            name="labName"
+            autocomplete="organization"
+            required
+            minlength="2"
+            maxlength="100"
+        /></label>
+        <label
+          >شماره موبایل<input
+            name="mobile"
+            type="tel"
+            dir="ltr"
+            inputmode="numeric"
+            autocomplete="tel"
+            required
+            pattern="09[0-9]{9}"
+            maxlength="11"
+            placeholder="09xxxxxxxxx"
+            title="شماره ۱۱ رقمی را با 09 و اعداد انگلیسی وارد کنید."
+        /></label>
+        <label
+          >توضیحات <small>(اختیاری)</small
+          ><textarea
+            name="description"
+            rows="2"
+            maxlength="500"
+            placeholder="مثلاً مدل و سال خرید دستگاه فعلی"
+          ></textarea></label
+        ><input class="trap" name="website" aria-hidden="true" tabindex="-1" autocomplete="off" />
+        <button>ثبت درخواست کارشناسی</button>
+        <output role="status"></output>
+      </form>
+    </section>
+    <section id="faq">
+      <div>
+        <div class="tag">پیش از ثبت درخواست</div>
+        <h2>سؤالات متداول</h2>
+      </div>
+      <div>
+        <details>
+          <summary>قیمت خرید دستگاه فعلی را چه کسی تعیین می‌کند؟</summary>
+          <p>
+            کارشناسان سانا مدل و وضعیت دستگاه شما را بررسی می‌کنند و قیمت خرید را اعلام می‌کنند.
+            تعویض پس از تأیید شما انجام می‌شود.
+          </p>
+        </details>
+        <details>
+          <summary>مبلغی که باید بپردازم چطور محاسبه می‌شود؟</summary>
+          <p>
+            قیمت توافق‌شده برای خرید دستگاه فعلی از قیمت مدل انتخابی شما کم می‌شود. کارشناس سانا
+            مبلغ باقی‌مانده و شرایط ویژه پرداخت را پیش از تصمیم‌گیری به شما اعلام می‌کند.
+          </p>
+        </details>
+        <details>
+          <summary>کدام مدل‌ها در طرح تعویض ارائه می‌شوند؟</summary>
+          <p>
+            می‌توانید از بین مدل سه‌پارت BHA3000 و دو مدل پنج‌پارت BHA5000 و BHA5100 Getein انتخاب
+            کنید. اگر هنوز تصمیم نگرفته‌اید، کارشناس سانا در انتخاب مدل به شما کمک می‌کند.
+          </p>
+        </details>
+        <details>
+          <summary>برای ثبت درخواست به عکس یا مدارک دستگاه نیاز دارم؟</summary>
+          <p>
+            برای تکمیل فرم، نام و نام خانوادگی، نام آزمایشگاه و شماره موبایل کافی است. اگر برای
+            کارشناسی به اطلاعات بیشتری نیاز باشد، کارشناس هنگام تماس راهنمایی‌تان می‌کند.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>سانا شفابخش راسپینا<a class="phone" href="tel:+982633107">۰۲۶ ۳۳۱۰۷</a></footer>
+  <dialog id="lead-modal" aria-labelledby="modal-heading">
+    <div class="modal-title">
+      <h2 id="modal-heading">درخواست کارشناسی</h2>
+      <button type="button" autofocus aria-label="بستن فرم">×</button>
+    </div>
+  </dialog>
+  <script>
+    const modal = document.querySelector("#lead-modal"),
+      leadForm = document.querySelector("form"),
+      mobile = matchMedia("(max-width:640px)");
+    function placeForm() {
+      if (!mobile.matches && modal.open) modal.close();
+      (mobile.matches ? modal : document.querySelector("#request")).append(leadForm);
+    }
+    placeForm();
+    mobile.addEventListener("change", placeForm);
+    modal.querySelector("button").onclick = () => modal.close();
+    modal.addEventListener("click", (event) => {
+      if (event.target !== modal) return;
+      const box = modal.getBoundingClientRect();
+      if (
+        event.clientX < box.left ||
+        event.clientX > box.right ||
+        event.clientY < box.top ||
+        event.clientY > box.bottom
+      )
+        modal.close();
+    });
+    const slider = document.querySelector(".hero-showcase"),
+      slides = [...slider.querySelectorAll(".showcase-slide")],
+      dots = [...slider.querySelectorAll(".slideshow-dots button")],
+      toggle = slider.querySelector(".slideshow-toggle"),
+      motion = matchMedia("(prefers-reduced-motion: reduce)");
+    let index = 0,
+      paused = motion.matches,
+      hover = false,
+      focus = false,
+      clock,
+      startX;
+    function display(n) {
+      index = (n + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("is-active", i === index);
+        slide.setAttribute("aria-hidden", i !== index);
+        dots[i].classList.toggle("is-active", i === index);
+        dots[i].setAttribute("aria-current", i === index);
+      });
+      slider.querySelector(".showcase-bottom bdi").textContent =
+        "Getein " + slides[index].dataset.name;
+    }
+    function schedule() {
+      clearInterval(clock);
+      toggle.setAttribute("aria-label", paused ? "ادامه نمایش خودکار" : "توقف نمایش خودکار");
+      toggle.textContent = paused ? "▶" : "Ⅱ";
+      if (!paused && !hover && !focus && !modal.open && !document.hidden)
+        clock = setInterval(() => display(index + 1), 2000);
+    }
+    slider.querySelector('[aria-label="دستگاه قبلی"]').onclick = () => display(index - 1);
+    slider.querySelector('[aria-label="دستگاه بعدی"]').onclick = () => display(index + 1);
+    dots.forEach((dot, i) => (dot.onclick = () => display(i)));
+    toggle.onclick = () => {
+      paused = !paused;
+      if (!paused) {
+        hover = false;
+        focus = false;
+      }
+      schedule();
+    };
+    slider.onmouseenter = () => {
+      hover = true;
+      schedule();
+    };
+    slider.onmouseleave = () => {
+      hover = false;
+      schedule();
+    };
+    slider.onfocusin = () => {
+      focus = true;
+      schedule();
+    };
+    slider.onfocusout = (e) => {
+      if (!slider.contains(e.relatedTarget)) {
+        focus = false;
+        schedule();
+      }
+    };
+    slider.ontouchstart = (e) => {
+      startX = e.touches[0].clientX;
+      clearInterval(clock);
+    };
+    slider.ontouchend = (e) => {
+      const delta = e.changedTouches[0].clientX - startX;
+      if (Math.abs(delta) > 45) display(index + Math.sign(delta));
+      schedule();
+    };
+    slider.ontouchcancel = schedule;
+    motion.onchange = () => {
+      paused = motion.matches;
+      schedule();
+    };
+    document.addEventListener("visibilitychange", schedule);
+    modal.addEventListener("close", schedule);
+    display(0);
+    schedule();
+    document.querySelectorAll('a[href="#request"]').forEach((link) =>
+      link.addEventListener("click", (event) => {
+        const selected = link.classList.contains("showcase-details")
+          ? slides[index].dataset.name
+          : link.dataset.model;
+        if (selected) leadForm.elements.model.value = selected;
+        if (mobile.matches) {
+          event.preventDefault();
+          modal.showModal();
+          modal.scrollTop = 0;
+          schedule();
+        }
+      }),
+    );
+  </script>
+  <script>
+    const form = document.querySelector("form"),
+      button = form.querySelector("button"),
+      statusBox = form.querySelector("output");
+    const campaign = "sana_cbc_trade_in",
+      params = new URLSearchParams(location.search);
+    const utm = { utm_campaign: campaign };
+    for (const key of ["utm_source", "utm_medium", "utm_content", "utm_term"]) {
+      const value = params.get(key)?.trim().slice(0, 200);
+      if (value) utm[key] = value;
+    }
+    form.onsubmit = async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      const { fullName, labName, mobile, website } = Object.fromEntries(new FormData(form));
+      const name = fullName.trim(),
+        organization = labName.trim();
+      if (name.length < 3 || organization.length < 2) {
+        statusBox.textContent = "نام و نام آزمایشگاه را کامل وارد کنید.";
+        return;
+      }
+      const product = form.elements.model.value,
+        company = "Getein";
+      const payload = {
+        name,
+        organization,
+        mobile,
+        description: form.elements.description.value.trim(),
+        productModel: product,
+        manufacturer: company,
+        productCategory: "CBC",
+        landingPage: "/",
+        utm,
+        honeypot: website,
+        fullName: name,
+        labName: organization,
+        product,
+        company,
+        pageUrl: location.origin + location.pathname,
+        campaign,
+        source: utm.utm_source || "",
+        medium: utm.utm_medium || "",
+        content: utm.utm_content || "",
+        term: utm.utm_term || "",
+        time: new Date().toISOString(),
+      };
+      button.disabled = true;
+      statusBox.textContent = "در حال ارسال…";
+      if (modal.open) statusBox.scrollIntoView({ block: "nearest" });
+      const controller = new AbortController(),
+        timer = setTimeout(() => controller.abort(), 60000);
+      try {
+        const response = await fetch(
+          "https://n8n.alecasgari.com/webhook/83591aad-47e3-475b-99a9-2f3d6d408e00",
+          {
+            method: "POST",
+            credentials: "omit",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            signal: controller.signal,
+          },
+        );
+        if (!response.ok) throw Error();
+        form.reset();
+        statusBox.style.color = "#02753b";
+        statusBox.textContent = "درخواست شما ثبت شد. کارشناس سانا با شما تماس می‌گیرد.";
+        button.hidden = true;
+        button.style.display = "none";
+      } catch {
+        statusBox.textContent = "ثبت درخواست تأیید نشد. دوباره تلاش کنید یا با سانا تماس بگیرید.";
+        button.disabled = false;
+      } finally {
+        clearTimeout(timer);
+      }
+    };
+  </script>
+</html>
