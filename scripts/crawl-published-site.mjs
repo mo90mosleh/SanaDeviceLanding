@@ -137,10 +137,12 @@ if (process.env.SANA_QA_DIR) {
         assert.notEqual(layout.styled, "block");
         assert.deepEqual(layout.broken, []);
         if (!route) {
-          await page.getByRole("tab", { name: /POCT/u }).click();
-          assert.equal(await page.locator("#poct").isVisible(), true);
+          assert.equal(await page.locator("a[download]").count(), 3);
+          assert.equal(await page.locator("details[open]").count(), 0);
+          await page.locator('[data-model="BHA5100"]').click();
+          assert.equal(await page.locator("select").inputValue(), "BHA5100");
         }
-        if (width <= 640) {
+        if (route && width <= 640) {
           await page.locator('.mobile-cta a[href="#consultation"]').click();
           await page.getByRole("dialog", { name: "درخواست مشاوره خرید" }).waitFor();
           await page.getByRole("button", { name: "بستن فرم مشاوره" }).click();
