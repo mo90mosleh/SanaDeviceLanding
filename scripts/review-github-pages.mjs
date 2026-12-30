@@ -117,9 +117,13 @@ try {
       if (route === "/") {
         assert.equal(await page.locator("details[open]").count(), 0);
         const models = ["BHA3000", "BHA5000", "BHA5100"];
+        await page.locator(".slideshow-dots button").nth(1).click();
+        assert.equal(await page.locator(".showcase-bottom bdi").textContent(), "Getein BHA5000");
         for (const model of models) {
           await page.locator('[data-model="' + model + '"]').click();
           assert.equal(await page.locator("select").inputValue(), model);
+          assert.equal(await page.locator("#lead-modal").isVisible(), width <= 640);
+          if (width <= 640 && model !== "BHA5100") await page.keyboard.press("Escape");
           const pdf = await page.locator('a[download*="' + model + '"]').getAttribute("href");
           assert.equal((await fetch(new URL(pdf, url))).status, 200);
         }
@@ -137,8 +141,10 @@ try {
         await page.fill('[name="fullName"]', "کاربر آزمایشی");
         await page.fill('[name="labName"]', "آزمایشگاه آزمایشی");
         await page.fill('[name="mobile"]', "09123456789");
+        await page.fill("textarea", "تست");
         await page.click("form button");
         await page.getByText(/درخواست شما ثبت شد/u).waitFor();
+        assert.equal(lead.description, "تست");
         assert.equal(lead.product, "BHA5100");
         assert.equal(lead.campaign, "sana_cbc_trade_in");
         assert.equal(lead.landingPage, "/");
